@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "limit",
+    "cursor",
+    "status"
+  ],
+  "used": [
+    "limit",
+    "cursor"
+  ]
+}
